@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo Sát Dự Án Game 2026</title>
+    <style>
+        body {
+            margin: 0; padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff; line-height: 1.6;
+            background: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .overlay { background-color: rgba(15, 23, 42, 0.85); min-height: 100vh; padding: 40px 20px; }
+        .container {
+            max-width: 850px; margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px;
+            padding: 40px; box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+        h1 { text-align: center; color: #00e5ff; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+        p.subtitle { text-align: center; color: #94a3b8; margin-bottom: 40px; font-size: 1.1em;}
+        h2.section-title { color: #fbbf24; border-bottom: 1px solid rgba(251, 191, 36, 0.3); padding-bottom: 10px; margin-top: 50px; text-transform: uppercase; font-size: 1.4em;}
+        .question-block { background: rgba(0, 0, 0, 0.4); padding: 25px; border-radius: 8px; margin-bottom: 25px; border-left: 4px solid #00e5ff; transition: transform 0.2s; }
+        .question-block:hover { transform: translateX(5px); }
+        .question-title { font-size: 1.15em; font-weight: 600; margin-bottom: 15px; color: #e2e8f0; }
+        .note { font-size: 0.85em; color: #fbbf24; font-style: italic; font-weight: normal; }
+        label { display: block; background: rgba(255, 255, 255, 0.05); padding: 14px 15px; margin-bottom: 10px; border-radius: 6px; cursor: pointer; transition: all 0.2s ease; }
+        label:hover { background: rgba(0, 229, 255, 0.1); border-left: 3px solid #00e5ff; }
+        input[type="radio"], input[type="checkbox"] { margin-right: 12px; transform: scale(1.3); cursor: pointer; accent-color: #00e5ff; }
+        textarea { width: 100%; height: 120px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 15px; border-radius: 8px; font-size: 1em; resize: vertical; box-sizing: border-box; }
+        textarea:focus { outline: none; border-color: #00e5ff; background: rgba(0, 229, 255, 0.05); }
+        .submit-btn {
+            display: block; width: 100%; padding: 18px; font-size: 1.3em; font-weight: bold;
+            color: #0f172a; background: linear-gradient(90deg, #00e5ff, #00b8cc); border: none; border-radius: 8px; cursor: pointer; text-transform: uppercase; margin-top: 40px; transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0, 229, 255, 0.3); }
+        .hidden-branch { display: none; border-left: 4px solid #fbbf24; margin-left: 20px; background: rgba(251, 191, 36, 0.05); }
+    </style>
+</head>
+<body>
+
+<div class="overlay">
+    <div class="container">
+        <h1>Khảo Sát Siêu Phẩm Game 2026</h1>
+        <p class="subtitle">Ý kiến của bạn hôm nay sẽ tạo ra tựa game bạn cày ngày mai!</p>
+
+        <form action="https://formspree.io/f/mgorkqdo" method="POST" id="gameSurvey">
+
+            <h2 class="section-title">Phần 1: Thông tin cơ bản</h2>
+            
+            <div class="question-block">
+                <div class="question-title">1. Nhóm tuổi của bạn là? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q01_Age" value="Duoi12" required> A. Dưới 12 tuổi (Thích dễ thương, khám phá).</label>
+                <label><input type="radio" name="Q01_Age" value="12_18" required> B. 12 - 18 tuổi (Học sinh/Sinh viên - Máu chiến, nhanh tay).</label>
+                <label><input type="radio" name="Q01_Age" value="19_25" required> C. 19 - 25 tuổi (Đi làm/Sinh viên - Thích cày cuốc, cọ xát).</label>
+                <label><input type="radio" name="Q01_Age" value="Tren25" required> D. Trên 25 tuổi (Thích giải trí nhanh, chill, ít căng thẳng).</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">2. Giới tính của bạn? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q02_Gender" value="Nam"> A. Nam</label>
+                <label><input type="radio" name="Q02_Gender" value="Nu"> B. Nữ</label>
+                <label><input type="radio" name="Q02_Gender" value="Khac"> C. Khác / Không muốn tiết lộ</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">3. Bạn dùng điện thoại hệ điều hành nào để chơi game? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q03_OS" value="iOS"> A. iOS (iPhone/iPad)</label>
+                <label><input type="radio" name="Q03_OS" value="Android"> B. Android (Samsung, Xiaomi, Oppo...)</label>
+                <label><input type="radio" name="Q03_OS" value="Both"> C. Chơi trên cả hai hoặc dùng Giả lập PC</label>
+            </div>
+
+            <h2 class="section-title">Phần 2: Thói quen chơi game</h2>
+            
+            <div class="question-block">
+                <div class="question-title">4. Khung giờ nào bạn thường cầm điện thoại chơi game nhất? <span class="note">[Chọn nhiều]</span></div>
+                <label><input type="checkbox" name="Q04_Time" value="SangSom"> A. Buổi sáng sớm</label>
+                <label><input type="checkbox" name="Q04_Time" value="NghiTrua"> B. Giờ nghỉ trưa</label>
+                <label><input type="checkbox" name="Q04_Time" value="BuoiToi"> C. Buổi tối rảnh rỗi</label>
+                <label><input type="checkbox" name="Q04_Time" value="NuaDem"> D. Nửa đêm</label>
+            </div>
+            
+            <div class="question-block">
+                <div class="question-title">5. Lý do lớn nhất khiến bạn mở một tựa game lên là gì? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q05_Reason" value="Stress"> A. Đang căng thẳng, muốn xả stress/đập phá.</label>
+                <label><input type="radio" name="Q05_Reason" value="GietThoiGian"> B. Muốn giết thời gian lúc chờ đợi.</label>
+                <label><input type="radio" name="Q05_Reason" value="BanBe"> C. Bạn bè réo gọi vào chơi chung.</label>
+                <label><input type="radio" name="Q05_Reason" value="CayNhiemVu"> D. Muốn cày tiếp nhiệm vụ hôm qua đang dở.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">6. Khi chơi game, bạn là mẫu người như thế nào? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q06_Persona" value="KhamPha"> A. Kẻ khám phá: Thích lùng sục map, đọc cốt truyện.</label>
+                <label><input type="radio" name="Q06_Persona" value="MauChien"> B. Chiến thần: Máu chiến, lao vào đánh nhau ngay.</label>
+                <label><input type="radio" name="Q06_Persona" value="NongDan"> C. Nông dân: Chăm chỉ, thích tích cóp tiền vàng, nâng cấp nhà.</label>
+                <label><input type="radio" name="Q06_Persona" value="ThietKe"> D. Tín đồ thời trang: Thích tốn giờ để chỉnh sửa quần áo, ngoại hình.</label>
+            </div>
+
+            <h2 class="section-title">Phần 3: Lối chơi & Điều khiển</h2>
+
+            <div class="question-block">
+                <div class="question-title">7. Trong trận đấu mỗi ngày cùng bạn bè, bạn thích lối chơi nào? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q07_Gameplay" value="Coop" onchange="handleBranching()"> A. Co-op: Hai đứa cùng hợp tác đánh quái/giải đố.</label>
+                <label><input type="radio" name="Q07_Gameplay" value="PvP" onchange="handleBranching()"> B. PvP: Hai đứa lập team đi đánh team khác.</label>
+                <label><input type="radio" name="Q07_Gameplay" value="Compete" onchange="handleBranching()"> C. Cạnh tranh: Chơi chung map, ai nhặt nhiều điểm hơn thì thắng.</label>
+            </div>
+
+            <div id="branch-coop" class="hidden-branch question-block">
+                <div class="question-title">🎯 ĐÀO SÂU: Bạn thích chia sẻ công việc thế nào trong Co-op? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="B1_Role" value="PhanCong"> Mỗi người 1 việc (Người chịu đòn, Người gây sát thương).</label>
+                <label><input type="radio" name="B1_Role" value="CungDanh"> Cả 2 cùng tập trung đánh 1 mục tiêu lớn.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">8. Thời gian lý tưởng cho 1 trận đấu mỗi ngày? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q08_Time" value="SieuToc"> A. Siêu tốc (1 - 2 phút).</label>
+                <label><input type="radio" name="Q08_Time" value="VuaPhai"> B. Vừa phải (3 - 5 phút).</label>
+                <label><input type="radio" name="Q08_Time" value="ChienThuat"> C. Chiến thuật (7 - 10 phút).</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">9. Cơ chế điều khiển nào khiến ngón tay bạn thoải mái nhất? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q09_Control" value="Joystick"> A. Joystick Ảo (Trái di chuyển, Phải tung chiêu).</label>
+                <label><input type="radio" name="Q09_Control" value="TapSwipe"> B. Tap & Drag (Chạm để bắn, Vuốt để lướt né đòn).</label>
+                <label><input type="radio" name="Q09_Control" value="OneHand"> C. Chơi bằng 1 tay (Màn hình dọc, điều khiển bằng ngón cái).</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">10. Nếu lỡ bị hạ gục trong trận, cơ chế "Hồi sinh" nên thế nào? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q10_Revive" value="TuDong"> A. Đợi 10 giây tự động sống lại.</label>
+                <label><input type="radio" name="Q10_Revive" value="BanCuu"> B. Bắt buộc bạn bè phải chạy lại gần để cứu.</label>
+                <label><input type="radio" name="Q10_Revive" value="ChetLaHet"> C. Chết là hết, ngồi làm khán giả xem bạn đánh.</label>
+            </div>
+
+            <h2 class="section-title">Phần 4: Sức mạnh & Vật phẩm</h2>
+
+            <div class="question-block">
+                <div class="question-title">11. Khi cày đạt Level 200 (Tối đa), bạn muốn phần thưởng là gì? <span class="note">[Chọn tối đa 2]</span></div>
+                <label><input type="checkbox" name="Q11_MaxLvl" value="Prestige"> A. Chuyển sinh (Về lv1, nhận cánh/hào quang vĩnh viễn).</label>
+                <label><input type="checkbox" name="Q11_MaxLvl" value="MapMoi"> B. Mở khóa bản đồ VIP chỉ dành cho lv 200.</label>
+                <label><input type="checkbox" name="Q11_MaxLvl" value="TacTuong"> C. Được tạc tượng tên mình ở sảnh Server.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">12. Để tạo cảm giác "tiếc không nỡ xóa game", bạn thích cách có đồ xịn nào? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q12_SunkCost" value="Grinding" onchange="handleBranching()"> A. Cày cuốc: Nhặt hàng ngàn mảnh vỡ rác rưởi để ghép lại.</label>
+                <label><input type="radio" name="Q12_SunkCost" value="Nurture" onchange="handleBranching()"> B. Nuôi dưỡng: Lấy đồ cùi bắp, đăng nhập nuôi nó mỗi ngày tiến hóa lên.</label>
+            </div>
+
+            <div id="branch-nurture" class="hidden-branch question-block">
+                <div class="question-title">🌱 ĐÀO SÂU: Bạn muốn đồ vật có "cảm xúc" không? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="B2_Emotion" value="Co"> Có, kiếm sáng lên khi thắng trận, xám xịt buồn bã khi thua.</label>
+                <label><input type="radio" name="B2_Emotion" value="Khong"> Không, chỉ cần ngoại hình đẹp và to lên là được.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">13. Cơ chế "Nâng cấp đồ" (Upgrade) nào làm bạn phấn khích? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q13_Upgrade" value="AnToan"> A. Thành công 100%, nhưng tốn siêu nhiều nguyên liệu.</label>
+                <label><input type="radio" name="Q13_Upgrade" value="HenXui"> B. Có tỉ lệ xịt (thất bại mất đồ), nhưng đập thành công thì cực kỳ phê.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">14. Bạn muốn "Cá nhân hóa" đồ đạc của mình tới mức nào? <span class="note">[Chọn tối đa 2]</span></div>
+                <label><input type="checkbox" name="Q14_Custom" value="DoiMau"> A. Tự do đổi màu sơn, dán decal.</label>
+                <label><input type="checkbox" name="Q14_Custom" value="KhacTen"> B. Khắc tên mình và ngày chế tạo lên vũ khí (ai soi info sẽ thấy).</label>
+                <label><input type="checkbox" name="Q14_Custom" value="HieuUng"> C. Chọn hiệu ứng khi đánh trúng địch (nổ pháo hoa, rơi sao vàng).</label>
+            </div>
+
+            <h2 class="section-title">Phần 5: Chuỗi Bạn Bè (Social Streak)</h2>
+
+            <div class="question-block">
+                <div class="question-title">15. Phần thưởng nào đủ hấp dẫn để bạn ngày nào cũng rủ bạn chơi 2 trận? <span class="note">[Chọn tối đa 2]</span></div>
+                <label><input type="checkbox" name="Q15_StreakReward" value="DoDoi"> A. Mở khóa đồ đôi/khung Avatar đôi độc quyền.</label>
+                <label><input type="checkbox" name="Q15_StreakReward" value="ThuCung"> B. Nuôi chung 1 con Pet (Nó chỉ lớn khi 2 đứa chơi chung).</label>
+                <label><input type="checkbox" name="Q15_StreakReward" value="Buff"> C. Nhận Buff tăng vàng và sức mạnh khi 2 người vào trận.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">16. Nếu 1 người bận làm đứt chuỗi 50 ngày, hình phạt nên là gì? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q16_Penalty" value="Reset" onchange="handleBranching()"> A. Reset về 0 (Tàn nhẫn nhưng thế mới áp lực).</label>
+                <label><input type="radio" name="Q16_Penalty" value="TruLui" onchange="handleBranching()"> B. Trừ lùi 5 ngày cho mỗi ngày nghỉ chơi.</label>
+                <label><input type="radio" name="Q16_Penalty" value="PetOm" onchange="handleBranching()"> C. Pet chung sẽ bị "ốm", tụt cấp, ngoại hình tàn tạ.</label>
+            </div>
+
+            <div id="branch-streak" class="hidden-branch question-block">
+                <div class="question-title">🔥 ĐÀO SÂU: Nếu lỡ đứt chuỗi, bạn có muốn tính năng "Chuộc lỗi"? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="B3_Forgive" value="NhiemVu"> Có, hệ thống giao nhiệm vụ siêu khó (VD: Thắng 5 trận liên tiếp) để lấy lại chuỗi.</label>
+                <label><input type="radio" name="B3_Forgive" value="Khong"> Không, làm sai thì cày lại từ đầu.</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">17. Nếu hai bạn cãi nhau, bạn muốn game có tính năng gì? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q17_Conflict" value="ChiaTay"> A. "Chia tay": Hủy kết bạn, tài sản chung chia đôi sòng phẳng.</label>
+                <label><input type="radio" name="Q17_Conflict" value="DinhChien"> B. "Đình chiến": Khóa tương tác 1 ngày cho hạ hỏa rồi mới chơi được tiếp.</label>
+            </div>
+
+            <h2 class="section-title">Phần 6: Nghe Nhìn & Kỹ Thuật</h2>
+
+            <div class="question-block">
+                <div class="question-title">18. Bạn thích phong cách hình ảnh của game đi theo hướng nào? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q18_Art" value="Pixel"> A. Pixel Art (Vuông vức hoài cổ, nhẹ máy như Minecraft).</label>
+                <label><input type="radio" name="Q18_Art" value="LowPoly"> B. 3D Low-poly (Khối hình mượt mà, tối giản, hiện đại).</label>
+                <label><input type="radio" name="Q18_Art" value="Anime"> C. Anime/Chibi (Nhân vật dễ thương, màu sắc rực rỡ).</label>
+                <label><input type="radio" name="Q18_Art" value="Meme"> D. Tấu hài (Nét vẽ bựa, hài hước, biểu cảm quá lố).</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">19. Thái độ của bạn đối với Quảng cáo (Ads) trong game miễn phí? <span class="note">[Chỉ chọn 1]</span></div>
+                <label><input type="radio" name="Q19_Ads" value="TuNguyen"> A. Sẵn sàng xem quảng cáo 30s để được X2 phần thưởng/Hồi sinh.</label>
+                <label><input type="radio" name="Q19_Ads" value="BinhThuong"> B. Có cũng được, miễn đừng tự nhảy ra che màn hình lúc đang đánh nhau.</label>
+                <label><input type="radio" name="Q19_Ads" value="Ghet"> C. Ghét, tôi sẵn sàng nạp tiền mua gói "Xóa Quảng Cáo Vĩnh Viễn".</label>
+            </div>
+
+            <div class="question-block">
+                <div class="question-title">20. Yếu tố nào sẽ khiến bạn quay video game đăng lên TikTok/Facebook? <span class="note">[Chọn tối đa 2]</span></div>
+                <label><input type="checkbox" name="Q20_Viral" value="Gameplay"> A. Một pha xử lý xuất thần hoặc một lỗi game (bug) siêu tấu hài.</label>
+                <label><input type="checkbox" name="Q20_Viral" value="Trend"> B. Nhân vật của tôi nhảy một điệu đang hot trend trên TikTok.</label>
+                <label><input type="checkbox" name="Q20_Viral" value="Flex"> C. Khoe (Flex) chuỗi ngày chơi cùng gấu/bạn thân lên đến 100 ngày.</label>
+            </div>
+
+            <h2 class="section-title">Phần 7: Ý Tưởng Điên Rồ Của Bạn</h2>
+
+            <div class="question-block" style="border-left-color: #fbbf24;">
+                <div class="question-title">21. Nếu bạn được quyền yêu cầu 1 tính năng "không giống ai" cho tựa game này, đó sẽ là gì? <span class="note">[Không bắt buộc]</span></div>
+                <textarea name="Q21_Feedback" placeholder="Ví dụ: Tôi muốn có vũ khí là một chiếc dép tổ ong có thể phóng boomerang... Hãy thoải mái ghi ra ý tưởng của bạn!"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">🚀 Hoàn Tất & Gửi Ý Tưởng 🚀</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function handleBranching() {
+        const q7 = document.querySelector('input[name="Q07_Gameplay"]:checked')?.value;
+        const q12 = document.querySelector('input[name="Q12_SunkCost"]:checked')?.value;
+        const q16 = document.querySelector('input[name="Q16_Penalty"]:checked')?.value;
+
+        // Nhánh Co-op
+        const branchCoop = document.getElementById('branch-coop');
+        if(q7 === 'Coop') { branchCoop.style.display = 'block'; } 
+        else { branchCoop.style.display = 'none'; }
+
+        // Nhánh Nuôi dưỡng
+        const branchNurture = document.getElementById('branch-nurture');
+        if(q12 === 'Nurture') { branchNurture.style.display = 'block'; } 
+        else { branchNurture.style.display = 'none'; }
+
+        // Nhánh Streak (Hiện nếu có hình phạt)
+        const branchStreak = document.getElementById('branch-streak');
+        if(q16) { branchStreak.style.display = 'block'; }
+    }
+</script>
+
+</body>
+</html>
